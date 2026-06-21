@@ -7,7 +7,7 @@ Depending on your performance, isolation, and budget needs, OCI offers two prima
 2. Bare Metal Instances (BM)
 
 ## Compute --> Instances --> Create
-## STAGE 1
+# STAGE 1
 <img width="1068" height="578" alt="image" src="https://github.com/user-attachments/assets/b14c3bea-54d1-4809-a941-fdd094e8e000" />
 
 ### Select the correct parameters as below
@@ -28,10 +28,10 @@ Depending on your performance, isolation, and budget needs, OCI offers two prima
 
 <img width="1167" height="733" alt="image" src="https://github.com/user-attachments/assets/5f1a80c9-854c-47b7-b44b-8922438675a6" />
 
-## STAGE 2
+# STAGE 2
 ## Security -- default settings
 
-## STAGE 3
+# STAGE 3
 ## Networking 
 
 ### Primary Network
@@ -52,12 +52,12 @@ Select **Automatically assign private IPv4 address**
 
 <img width="1099" height="578" alt="image" src="https://github.com/user-attachments/assets/7c1d225e-ceea-445a-a92e-00d8e2c0b308" />
 
-## STAGE 4
+# STAGE 4
 ## Storage
 
 Do not change anything- keep it default settings
 
-## STAGE 5
+# STAGE 5
 ## Review 
 
 Look at the review page if all details are selected properly
@@ -65,6 +65,8 @@ Look at the review page if all details are selected properly
 ## Create 
 
 Click on **Create** to create the instance.
+
+# Instance Created
 
 <img width="1456" height="594" alt="image" src="https://github.com/user-attachments/assets/fcbcf1b2-21a0-4581-83b4-2d4147ccde5b" />
 
