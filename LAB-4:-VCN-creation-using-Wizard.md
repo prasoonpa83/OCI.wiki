@@ -28,6 +28,6 @@
 
 <img width="1218" height="656" alt="image" src="https://github.com/user-attachments/assets/94c3cfad-07a6-492e-968d-9959025841c3" />
 
-#### Networking --> Virtual cloud networks --> Select compartment --> hub_network_compartment
+#### Networking --> Virtual cloud networks --> Select compartment (Applied filters) --> hub_network_compartment
 
 <img width="1449" height="603" alt="image" src="https://github.com/user-attachments/assets/f3d98cdc-f97a-4fa5-8ec2-d35695149dda" />
