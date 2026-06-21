@@ -64,7 +64,9 @@ Do not change anything- keep it in the default settings
 # STAGE 5
 ## Review 
 
-Look at the review page if all details are selected properly
+Look at the review page to see if all details are selected properly
+
+<img width="1307" height="521" alt="image" src="https://github.com/user-attachments/assets/ce412d53-457d-4790-b07b-7e41d3f4b136" />
 
 ## Create 
 
