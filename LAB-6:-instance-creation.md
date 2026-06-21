@@ -31,6 +31,8 @@ Depending on your performance, isolation, and budget needs, OCI offers two prima
 # STAGE 2
 ## Security -- default settings
 
+<img width="1001" height="352" alt="image" src="https://github.com/user-attachments/assets/2af8c728-1898-479e-bc44-e3e3a7b589e7" />
+
 # STAGE 3
 ## Networking 
 
@@ -55,7 +57,9 @@ Select **Automatically assign private IPv4 address**
 # STAGE 4
 ## Storage
 
-Do not change anything- keep it default settings
+Do not change anything- keep it in the default settings
+
+<img width="1143" height="390" alt="image" src="https://github.com/user-attachments/assets/5d4c4525-f9db-4143-b8cc-7fc33b614985" />
 
 # STAGE 5
 ## Review 
