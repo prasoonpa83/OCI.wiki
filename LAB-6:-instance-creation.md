@@ -77,6 +77,11 @@ Click on **Create** to create the instance.
 
 <img width="1907" height="862" alt="image" src="https://github.com/user-attachments/assets/e409186e-7c54-47b7-b3bc-1797941a857b" />
 
+# Instance - bastian_server **Stopped**
+
+<img width="1456" height="594" alt="image" src="https://github.com/user-attachments/assets/d3c0b9c8-bcc7-45f4-9c49-f9ffff6b5df6" />
+
+
 
 
 
