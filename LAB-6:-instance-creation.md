@@ -1,1 +1,76 @@
 # Instance Creation
+
+In Oracle Cloud Infrastructure (OCI), an instance is a compute host or a virtual machine (VM) running in the cloud. Think of it as a server that you lease from Oracle to run your applications, databases, or workloads.
+
+Depending on your performance, isolation, and budget needs, OCI offers two primary types of instances:
+1. Virtual Machine Instances (VM) 
+2. Bare Metal Instances (BM)
+
+## Compute --> Instances --> Create
+
+<img width="1068" height="578" alt="image" src="https://github.com/user-attachments/assets/b14c3bea-54d1-4809-a941-fdd094e8e000" />
+
+### Select the correct parameters as below
+
+<img width="1454" height="736" alt="image" src="https://github.com/user-attachments/assets/ff7cdc02-76e9-44cc-a7c7-f81f45352696" />
+
+## Fault Domain --> Select the default selected by OCI
+
+## Image select 
+
+### Change Image --> Oracle Linux 9 
+(Do not select the latest version. Choose version one below the latest version (Oracle Linux 10)
+
+<img width="1449" height="719" alt="image" src="https://github.com/user-attachments/assets/09e3b576-694c-471d-86d1-b7f0a9885793" />
+
+## Shape 
+### Change Shape --> AMD --> VM.Standard.E5.Flex (Number of OCPUs = 2, Amount of Memory(GB) = 24)
+
+<img width="1167" height="733" alt="image" src="https://github.com/user-attachments/assets/5f1a80c9-854c-47b7-b44b-8922438675a6" />
+
+## Security -- default settings
+
+## Networking 
+
+### Primary Network
+
+Select VCN Compartment **hub_network_compartment** select VCN **hub_vcn**
+
+### Subnet
+
+Select Subnet Compartment **hub_network_compartment** select Subnet **public subnet-hub_vcn (regional)**
+
+### Private IPv4 address assignment
+
+Select **Automatically assign private IPv4 address**
+
+<img width="1460" height="738" alt="image" src="https://github.com/user-attachments/assets/48aa9758-093e-4eb6-a127-51f998b45330" />
+
+### Download both the keys and keep it safe
+
+<img width="1099" height="578" alt="image" src="https://github.com/user-attachments/assets/7c1d225e-ceea-445a-a92e-00d8e2c0b308" />
+
+## Storage
+
+Do not change anything- keep it default settings
+
+## Review 
+
+Look at the review page if all details are selected properly
+
+## Create 
+
+Click on **Create** to create the instance.
+
+<img width="1456" height="594" alt="image" src="https://github.com/user-attachments/assets/fcbcf1b2-21a0-4581-83b4-2d4147ccde5b" />
+
+
+## Stop the Instance since it will incur the cost
+
+<img width="1917" height="577" alt="image" src="https://github.com/user-attachments/assets/0ed3d2d1-4f8c-41d3-a4ab-3afd4b657883" />
+
+<img width="1907" height="862" alt="image" src="https://github.com/user-attachments/assets/e409186e-7c54-47b7-b3bc-1797941a857b" />
+
+
+
+
