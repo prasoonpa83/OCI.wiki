@@ -1,6 +1,21 @@
 # Performance Monitoring and Alerting for CPU, Memory of Instance
 
-Compute --> Instance (eg: bastian_server)--> Monitoring
+## High Utilization of Server Issue
+
+When received notification of high utilization of Server( Instance), we edit the configuration. This is possible only when we select the FLEX option while creating the Insatnce,
+
+<img width="1235" height="616" alt="image" src="https://github.com/user-attachments/assets/73150564-3107-4580-b8c9-02cecd934eb2" />
+
+<img width="1153" height="715" alt="image" src="https://github.com/user-attachments/assets/2aabcc34-392a-4661-8e4c-6fc29955f2a4" />
+
+Save Changes and Reboot
+
+Downgraded the Instance Changed OCPU reduced to 1 and Memory reduced from 24 to 12
+
+<img width="1243" height="396" alt="image" src="https://github.com/user-attachments/assets/9c7a3a05-a670-4328-850f-89e58915bab3" />
+
+
+## Compute --> Instance (eg: bastian_server)--> Monitoring
 
 <img width="1439" height="690" alt="image" src="https://github.com/user-attachments/assets/2782c951-4d64-44af-aa7a-d98b2b22b303" />
 
@@ -40,18 +55,3 @@ Next--> Review --> Create
 
 <img width="1247" height="474" alt="image" src="https://github.com/user-attachments/assets/779104ba-d7af-4a24-8bd9-681997a9af17" />
 
-## High Utilization of Server Issue
-
-When received notification of high utilization of Server( Instance), we edit the configuration. This is possible only when we select the FLEX option while creating the Insatnce,
-
-<img width="1235" height="616" alt="image" src="https://github.com/user-attachments/assets/73150564-3107-4580-b8c9-02cecd934eb2" />
-
-<img width="1153" height="715" alt="image" src="https://github.com/user-attachments/assets/2aabcc34-392a-4661-8e4c-6fc29955f2a4" />
-
-Save Changes and Reboot
-
-Downgraded the Instance Changed OCPU reduced to 1 and Memory reduced from 24 to 12
-
-<img width="1243" height="396" alt="image" src="https://github.com/user-attachments/assets/9c7a3a05-a670-4328-850f-89e58915bab3" />
-
- 
