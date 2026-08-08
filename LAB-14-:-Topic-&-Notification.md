@@ -27,3 +27,27 @@ A subscription is an endpoint for a topic. Published messages are sent to each s
 <img width="783" height="499" alt="image" src="https://github.com/user-attachments/assets/cbe48fbf-3558-47de-9c29-af5dd9c09486" />
 
 **Create**
+
+Creating Subscription for Topic --> Select Subscription Topic
+
+Configure Subscription
+
+Protocol -->Email --> enter the email id --> Create
+
+<img width="907" height="687" alt="image" src="https://github.com/user-attachments/assets/80435d5c-5fea-4e56-8d0e-d46defe51996" />
+
+Received Email notification to confirm Subscription
+
+<img width="869" height="604" alt="image" src="https://github.com/user-attachments/assets/f2e05617-926d-487f-a508-11f2030e8238" />
+
+Subscription Confirmed
+
+<img width="620" height="713" alt="image" src="https://github.com/user-attachments/assets/00c6d413-1a54-44e2-adae-ba1de1edced3" />
+
+Subscription Status "Active"
+
+<img width="1192" height="402" alt="image" src="https://github.com/user-attachments/assets/bb662f42-f1ad-4e52-86eb-60fbb64e1aa1" />
+
+
+
+
