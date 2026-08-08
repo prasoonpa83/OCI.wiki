@@ -55,3 +55,6 @@ Next--> Review --> Create
 
 <img width="1247" height="474" alt="image" src="https://github.com/user-attachments/assets/779104ba-d7af-4a24-8bd9-681997a9af17" />
 
+Email Notification Alert for Memory Utilization
+
+<img width="1187" height="622" alt="image" src="https://github.com/user-attachments/assets/78abc8f1-ab78-494b-854a-7aa4b03181ac" />
