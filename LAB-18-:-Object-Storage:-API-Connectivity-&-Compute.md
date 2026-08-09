@@ -113,4 +113,50 @@ Regions ---> Manage regions
 Do you want to generate a new API Signing RSA Key
 
 <img width="568" height="403" alt="image" src="https://github.com/user-attachments/assets/f2a39728-7bb6-4692-b45f-e27eb4b0dcf1" />
+Successfully created config file.
 
+**In PuTTy open oci root**
+
+Enter the following commands to go into oci root and to list all oci files
+
+```
+cd /root/.oci
+
+ls -lrth
+```
+To display file names of config file from the list 
+```
+cat config
+```
+Access the public key file
+```
+cat oci_api_key.pem
+```
+<img width="578" height="385" alt="image" src="https://github.com/user-attachments/assets/0fd7c533-6e57-4636-afc3-2748306f1cb7" />
+
+**Setting Up API Key for OCI Current User**
+
+Identity &Security --> Domains --> Default (domain) --> User Management --> Current User
+
+<img width="1180" height="582" alt="image" src="https://github.com/user-attachments/assets/379a0a88-ecc7-4b78-9b12-3a9208cb9630" />
+
+Go to API Keys --> Add Api Key --> Paste the public key (Begin Public key to End Public Key) --> Add --> Configuration File preview
+<img width="1134" height="434" alt="image" src="https://github.com/user-attachments/assets/f4765e3d-5dc5-4bcd-9c28-1081b2f1a0be" />
+
+Cross-verify it with the Fingerprint, OCID and ternancy OCID from the config
+
+The bucket is now successfully linked to the instance, allowing us to transfer the backup from the instance to the bucket.
+
+## Sending files to bucket Again
+
+```
+oci os object put -bn hub_bucket1 --file scripts08082026.tar
+```
+<img width="584" height="218" alt="image" src="https://github.com/user-attachments/assets/aa7318c9-754e-4df8-8960-c6701dd8bcbd" />
+
+
+### Go to **Buckets** in OCI to check whether the tar file has been successfully uploaded
+
+<img width="1165" height="588" alt="image" src="https://github.com/user-attachments/assets/5165213f-41b4-4d5d-ba63-da202ee2cf2b" />
+
+Tar file has been successfully uploaded.
