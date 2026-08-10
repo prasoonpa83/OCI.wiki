@@ -130,7 +130,7 @@ Tag values: PROD, DEV, UAT, TEST
 
 <img width="1033" height="669" alt="image" src="https://github.com/user-attachments/assets/c9817162-fc91-4d2d-8b33-0ba5fa309fa4" />
 
-**Creating a Tag key definition with Tag Value Type Static** 
+**Creating a Tag key definition with Tag Value Type Static Value** 
 
 <img width="1427" height="695" alt="image" src="https://github.com/user-attachments/assets/4d4fc188-3bcc-461f-86ee-6f5b4219c578" />
 
