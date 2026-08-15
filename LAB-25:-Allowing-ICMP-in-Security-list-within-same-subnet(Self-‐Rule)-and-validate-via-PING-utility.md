@@ -1,0 +1,1 @@
+# Allowing ICMP in Security list within same subnet(Self -Rule) and validate via PING utility
