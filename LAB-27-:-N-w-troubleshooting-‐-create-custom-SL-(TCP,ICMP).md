@@ -51,10 +51,35 @@ Note: Never remove or terminate security list from VCN. Once we add custom Secur
 
 First Adding the Ingress Rule and Checking PuTTY to login to Instance
 
-<img width="1341" height="647" alt="image" src="https://github.com/user-attachments/assets/4a734ce8-a221-4976-9d19-7bbef6a66e3c" />
+<img width="1341" height="647" alt="image" src="https://github.com/user-attachments/assets/a87d4beb-327d-4dae-92ce-fcb4a99adf86" />
 
+## Network Troubleshooting
 
-
-
+### Checking with the Ping command. Adding Ingress rule and Egress rule with CIDR **0.0.0.0/0** and ICMP Protocol
 
  
+<img width="1224" height="666" alt="image" src="https://github.com/user-attachments/assets/ac916b7d-4541-489c-a6b1-1307c048d7ce" />
+
+
+<img width="1188" height="425" alt="image" src="https://github.com/user-attachments/assets/19c249e1-642b-4ac2-8c96-6a851c0d04fa" />
+
+
+### Adding the public subnet CIDR to Ingress and Egress rule removing the open to all CIDR and checking Ping command 
+
+
+<img width="794" height="709" alt="image" src="https://github.com/user-attachments/assets/37533ba4-a025-465a-aa15-fff89832d88c" />
+
+<img width="1208" height="429" alt="image" src="https://github.com/user-attachments/assets/baef8b82-cafc-42e9-aaef-26a17a47a9bc" />
+
+
+In case we want to check that our server is communicating or not, we can check by using the Ping google.com 
+
+<img width="535" height="417" alt="image" src="https://github.com/user-attachments/assets/ee574b1e-d10b-4d95-889c-7a21c5cdd242" />
+
+
+**Its not working. We need to add Egress rule 0.0.0.0/0 CIDR ICMP Protocol.**
+
+
+<img width="1290" height="715" alt="image" src="https://github.com/user-attachments/assets/b836434d-f68b-428b-bd02-cf13c1dae3f4" />
+
+
