@@ -55,9 +55,12 @@ Internet Gateway --> CIDR (0.0.0.0/0) --> Custom ig
 
 <img width="448" height="617" alt="image" src="https://github.com/user-attachments/assets/4ed896a4-70f7-4bdf-ad05-20baf2876a69" />
 
+
 <img width="876" height="388" alt="image" src="https://github.com/user-attachments/assets/ddf10af6-2d3f-436b-ad80-9db6331e8104" />
 
+
 <img width="1460" height="725" alt="image" src="https://github.com/user-attachments/assets/fb143685-f947-48f1-a9a0-0faeae700b98" />
+
 
 <img width="1122" height="361" alt="image" src="https://github.com/user-attachments/assets/7b4fbdb2-16d1-4efc-a6fe-2bfbd117cec0" />
 
@@ -70,6 +73,7 @@ CIDR: we cannot give same CIDR for 2 VCNs. we will not be able to connect betwee
 **Before deleting the VCN, delete all services connected to the VCN. (SL, Subnet, Gateway, Route Table)**
 
 <img width="738" height="400" alt="image" src="https://github.com/user-attachments/assets/65622194-a136-4e58-8d64-08032d8d5602" />
+
 
 <img width="472" height="538" alt="image" src="https://github.com/user-attachments/assets/d9f9dcdb-9909-48de-b520-e7f1be7d4c22" />
 
@@ -92,6 +96,7 @@ Custom Name --> CIDR (172.16.0.0/24) --> Default Route table --> Create
 
 <img width="1443" height="718" alt="image" src="https://github.com/user-attachments/assets/f90bb2c5-71d8-49b3-9216-f54732400e05" />
 
+
 <img width="604" height="417" alt="image" src="https://github.com/user-attachments/assets/4e969cca-e59c-4447-a56b-ed2a58cbfdfa" />
 
 Creating Internet  Gateway
@@ -107,6 +112,76 @@ Custom Name --? Route Rule --> Internet gateway --> CIDR
 <img width="1453" height="719" alt="image" src="https://github.com/user-attachments/assets/0dbc0e0a-c216-4c37-97c2-82811a44b22f" />
 
 
-VCN --> Subnet --> Public Subnet --> Edit 
+**VCN --> Subnet --> Public Subnet --> Edit **
 
 <img width="927" height="537" alt="image" src="https://github.com/user-attachments/assets/80e8020f-6b96-40fd-aa8a-34ba2e8826ee" />
+
+
+**Adding Ingress and Egress rule in Public Subnet**
+
+<img width="1126" height="704" alt="image" src="https://github.com/user-attachments/assets/55900195-2d55-428a-90d5-dfadb6592676" />
+
+
+**Adding Ingress and Egress rule in Private Subnet**
+
+<img width="1147" height="665" alt="image" src="https://github.com/user-attachments/assets/9506d55b-beb2-4166-91f9-276cb2548bbe" />
+
+
+### **Creating Public Instance and Public Instance**
+
+<img width="956" height="280" alt="image" src="https://github.com/user-attachments/assets/f67ffce6-7b9b-4df1-a0c7-39e894243c0f" />
+
+
+**Verify Network Connectivity using the ping command**
+
+```
+ping 172.16.1.190
+```
+<img width="566" height="377" alt="image" src="https://github.com/user-attachments/assets/b8b943b2-d782-4fad-9d14-a02ff94488a0" />
+
+**Installing telnet into the server**
+```
+yum install telnet
+```
+
+**Checking the telnet command Again**
+
+<img width="583" height="733" alt="image" src="https://github.com/user-attachments/assets/7f3190d3-451c-4ab2-ba42-18c8c5b1e9fb" />
+
+
+### Logging into Private Instance using the Public Instance (Jump server) 
+
+```
+mkdir keys
+ls -lrth
+cd keys
+```
+
+```
+vi privkey.pem
+```
+
+Copy and Paste the key in the command and save and exit
+
+```
+:wq!
+```
+
+Modify the permission of the key file
+
+```
+ls -lrth
+chmod 600 privkey.pem
+```
+
+Login to private instance using the command below
+
+```
+ssh -i /root/keys/privkey.pem opc@172.16.1.190
+````
+
+
+<img width="583" height="421" alt="image" src="https://github.com/user-attachments/assets/d7f1680e-cdad-4eb9-adf8-741f28575bd0" />
+
+
+Successfully logged into Private instance through Public Instance
