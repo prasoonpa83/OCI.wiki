@@ -119,12 +119,12 @@ Custom Name --? Route Rule --> Internet gateway --> CIDR
 
 **Adding Ingress and Egress rule in Public Subnet**
 
-<img width="1126" height="704" alt="image" src="https://github.com/user-attachments/assets/55900195-2d55-428a-90d5-dfadb6592676" />
+<img width="1273" height="683" alt="image" src="https://github.com/user-attachments/assets/3b5c553a-8b32-44ec-b0c2-50882a88215e" />
 
 
 **Adding Ingress and Egress rule in Private Subnet**
 
-<img width="1147" height="665" alt="image" src="https://github.com/user-attachments/assets/9506d55b-beb2-4166-91f9-276cb2548bbe" />
+<img width="1272" height="662" alt="image" src="https://github.com/user-attachments/assets/03d02dac-27cb-4ad1-a6ef-d3f636535ace" />
 
 
 ### **Creating Public Instance and Public Instance**
