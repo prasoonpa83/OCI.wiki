@@ -161,7 +161,7 @@ telnet 192.168.x.x 80
 
 **1. Security List: Adding TCP Port 80 to the SL**
 
-**2. Adding Port 80 to the firewall **
+**2. Adding Port 80 to the firewall**
 
 **3. Checking with the telnet command to check if we can connect via port 80**
 
