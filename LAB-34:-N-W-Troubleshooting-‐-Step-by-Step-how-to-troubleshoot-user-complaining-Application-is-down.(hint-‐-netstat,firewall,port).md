@@ -157,5 +157,13 @@ telnet 192.168.x.x 80
 <img width="1282" height="628" alt="image" src="https://github.com/user-attachments/assets/8f155dd3-8807-4efb-bb12-42b745b502fa" />
 
 
+### To conclude,  we can list out the Troubleshooting Process
 
+**1. Security List: Adding TCP Port 80 to the SL**
+
+**2. Adding Port 80 to the firewall **
+
+**3. Checking with the telnet command to check if we can connect via port 80**
+
+### Pre-requisite: Nat Gateway created and added to Route table of private subnet of Spoke VCN.  Internet gateway in bastian server. DRG Created and attachment done. 
 
