@@ -56,7 +56,7 @@ Enter name of the drg --> hub_to_spoke_drg
 
 **Creating Custom Security List for Spoke Private subnet and adding Ingress and Egress Rules**
 
-<img width="1080" height="683" alt="image" src="https://github.com/user-attachments/assets/7868f212-70cf-4d31-8410-b3aadfbd0976" />
+<img width="1271" height="663" alt="image" src="https://github.com/user-attachments/assets/e5af3cce-ef72-4183-abd3-93350c076a1f" />
 
 
 **Updating the custom security list of Public subnet**
