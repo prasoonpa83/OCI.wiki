@@ -77,7 +77,7 @@ Enter name of the drg --> hub_to_spoke_drg
 
 <img width="960" height="528" alt="image" src="https://github.com/user-attachments/assets/16099d25-21d3-4beb-886e-f84d1697977b" />
 
-<img width="804" height="396" alt="image" src="https://github.com/user-attachments/assets/48975720-9b37-482a-8ee1-8f82abda8434" />
+<img width="800" height="401" alt="image" src="https://github.com/user-attachments/assets/71878aba-f590-41d3-b8e0-a5c79fa99ab0" />
 
 
 **Adding new route table to private subnet of spoke vcn**
