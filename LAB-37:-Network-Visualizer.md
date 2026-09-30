@@ -7,4 +7,7 @@ Network Visualizer can help you understand relationships between components such
 VCNs, Subnets, Compute instances, Route tables, Security Lists, Internet Gateways, NAT Gateways, Service Gateways, DRGs, Dynamic routing attachments
 
 
-<img width="1465" height="733" alt="image" src="https://github.com/user-attachments/assets/2f0be237-b54a-47b2-9c84-5c0b299b21e2" />
+<img width="1107" height="737" alt="image" src="https://github.com/user-attachments/assets/4bcb6724-498a-408d-8d6b-63dcb5d1cea0" />
+
+<img width="1452" height="728" alt="image" src="https://github.com/user-attachments/assets/de37b954-b6a2-416b-ac2d-84295ba58ea9" />
+
