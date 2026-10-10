@@ -65,4 +65,27 @@ The **key principle** is that the user does not connect directly to the **databa
 
 <img width="813" height="596" alt="image" src="https://github.com/user-attachments/assets/5a073650-f908-4ed8-bd33-762f5c6c0fcd" />
 
+### Creating spoke_3tiervcn and 3 subnets inside the vcn in the spoke_network_compartment
+
+<img width="1018" height="421" alt="image" src="https://github.com/user-attachments/assets/612a23e0-c49a-4deb-b071-3ec9e1826d0d" />
+
+### Creating Security Lists for 3 subnets
+
+<img width="737" height="468" alt="image" src="https://github.com/user-attachments/assets/55a82d59-274b-40a1-9d5b-f656629b86fb" />
+
+<img width="1046" height="602" alt="image" src="https://github.com/user-attachments/assets/cc5cd97e-7d9e-46a5-8150-d063bdee7ea8" />
+
+<img width="1165" height="605" alt="image" src="https://github.com/user-attachments/assets/389b368b-6d75-46d7-9f7d-3777fbaa9dd4" />
+
+<img width="1081" height="595" alt="image" src="https://github.com/user-attachments/assets/94b9f6e5-6c27-423c-8bcb-8ef8ccd87c43" />
+
+
+### Creating Gateways - Internet, NAT, and Service Gateways
+
+<img width="1200" height="586" alt="image" src="https://github.com/user-attachments/assets/005102c3-91d5-4416-85aa-fbcc82888547" />
+
+
+### Creating Route Table for subnets and attaching the route rules
+
+<img width="845" height="452" alt="image" src="https://github.com/user-attachments/assets/147f9b83-176a-4bf3-b6c9-94e91f9e38b7" />
 
