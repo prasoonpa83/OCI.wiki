@@ -85,7 +85,11 @@ The **key principle** is that the user does not connect directly to the **databa
 <img width="1200" height="586" alt="image" src="https://github.com/user-attachments/assets/005102c3-91d5-4416-85aa-fbcc82888547" />
 
 
-### Creating Route Table for subnets and attaching the route rules
+### Creating Route Tables for subnets, attaching it to subnet, and adding the gateways in the route rules
+
+**Internet Gateway is attached to web_subnet_rt**
+
+**NAT and Service Gateway are attached to app_subnet_rt**
 
 <img width="845" height="452" alt="image" src="https://github.com/user-attachments/assets/147f9b83-176a-4bf3-b6c9-94e91f9e38b7" />
 
