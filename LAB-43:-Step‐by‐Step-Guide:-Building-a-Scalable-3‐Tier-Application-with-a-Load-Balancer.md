@@ -67,6 +67,48 @@ sudo firewall-cmd --list-all
 
 ## Creating Load Balancer
 
+An OCI Load Balancer distributes incoming network traffic across multiple backend servers to improve an application's availability, scalability, and performance.
+
+In a typical 3-tier application architecture, a load balancer sits between users and the web or application servers. Instead of sending every request to one server, it distributes requests across multiple healthy servers.
+
+**Components in Load Balancer**
+
+Listener: Accepts incoming traffic on a port, such as TCP 80 or TCP 443.
+
+Backend set: Groups backend servers together with a load-balancing policy and health-check policy.
+
+Backend server: The actual compute instance receiving application traffic.
+
+Health check: Determines whether a backend server is available to receive traffic.
+
+Load-balancing policy: Determines how traffic is distributed among healthy servers.
+
+SSL/TLS configuration: Enables HTTPS and can terminate encrypted connections at the load balancer.
+
+**Load-balancing policies**
+
+Weighted Round Robin: Distributes requests sequentially among backend servers in a behind set list.
+
+Least Connections: Directs traffic based on the fewest of active connections.
+
+IP Hash: Uses client IP information to help maintain consistent routing. The requests from a particular client are directed to the same backend server.
+
+**Visibility Type in Load Balancer**
+
+**Public and Private**
+
+```
+Feature          | Public                           | Private
+
+IP address       | Public IP                        | Private IP
+Internet access  | Can accept internet traffic      | Not directly accessible from the public internet
+Typical use      | Public websites and APIs         | Internal applications and services
+Example          | Customer-facing web application  | Internal application or database-facing service
+
+```
+
+
+
 **Networking --> Load balancer --> Create load balancer**
 
 Create the load balancer in the VCN where the app server is, on the web subnet (the public subnet). We choose the Spoke Network Compartment, spoke_3tiervcn and web_subnet.
