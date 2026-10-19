@@ -42,4 +42,78 @@ In the **Spoke VCN** we have 3 subnets: **web subnet, app subnet and database (d
 
 <img width="671" height="458" alt="image" src="https://github.com/user-attachments/assets/71014ac4-2bb0-4699-aa13-8f27e49b169d" />
 
+### Log in to the Bastian Server and routing it to App server in the Terminal
+
+<img width="577" height="376" alt="image" src="https://github.com/user-attachments/assets/5e8f4e02-b370-416b-b01b-b6f36eb99bf8" />
+
+**Installing HTTP in the app server, starting, enabling and adding it to the firewall**
+
+```
+sudo dnf install httpd
+systemctl start httpd
+systemctl enable httpd
+```
+```
+sudo firewall-cmd --list-all
+sudo firewall-cmd --permanent --add-service=http
+sudo firewall-cmd --reload
+sudo firewall-cmd --list-all
+```
+<img width="740" height="449" alt="image" src="https://github.com/user-attachments/assets/74610a6f-a24e-454a-a3bd-41d33d3c4e8c" />
+
+**Trying telnet and ICMP commands to check whether the connection is established between the Bastian and App server**
+
+<img width="581" height="240" alt="image" src="https://github.com/user-attachments/assets/6515fa5f-0c70-41f6-96e7-4b227f1b1ae1" />
+
+## Creating Load Balancer
+
+**Networking --> Load balancer --> Create load balancer**
+
+Create the load balancer in the VCN where the app server is, on the web subnet (the public subnet). We choose the Spoke Network Compartment, spoke_3tiervcn and web_subnet.
+
+<img width="1233" height="679" alt="image" src="https://github.com/user-attachments/assets/ca3e4e4c-4ea7-4965-9fbe-7dced1a51ae9" />
+
+**Choosing backend server (app server)**
+
+<img width="1206" height="659" alt="image" src="https://github.com/user-attachments/assets/057bc7fd-aa1f-4a54-a9d4-752798ce4aa5" />
+
+**Choosing HTTP port 80**
+
+<img width="896" height="550" alt="image" src="https://github.com/user-attachments/assets/972c55c3-8fbd-4bde-a42f-29f77515c26c" />
+
+**Status of Load Balancer**
+
+<img width="726" height="410" alt="image" src="https://github.com/user-attachments/assets/97955cd1-3e0c-42c5-a454-202344274316" />
+
+**Note the IP address of the load balancer**
+
+<img width="687" height="507" alt="image" src="https://github.com/user-attachments/assets/0078492e-b3e0-40eb-8af8-df20f6d75ba6" />
+
+
+## Adding the application and login into it
+
+In the app server console in the Terminal
+
+```
+cd /var/www/html
+```
+
+The script link [HTML Script](https://github.com/prasoonpa83/OCI/wiki/Html-file-Script-for-ITSM-Tool)
+
+```
+vi index.html (paste the script)
+:wq!
+```
+
+## Now loading the app using the public Ip of Load balancer
+
+Since we are using http protocol and https protocol we need to input **http://129.80.241.159**
+
+<img width="722" height="87" alt="image" src="https://github.com/user-attachments/assets/5e60f621-a98f-4c98-8562-12dbbe25805e" />
+
+<img width="1428" height="709" alt="image" src="https://github.com/user-attachments/assets/6127a13a-a9d1-4260-a1bd-8bd7c9505196" />
+
+**Create New Incident**
+
+<img width="792" height="703" alt="image" src="https://github.com/user-attachments/assets/6e981ef6-a400-4981-908b-dcf30add4547" />
 
