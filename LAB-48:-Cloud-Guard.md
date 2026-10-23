@@ -39,3 +39,15 @@ Think of Cloud Guard as a security guard for your cloud infrastructure. It is a 
 
 <img width="953" height="451" alt="image" src="https://github.com/user-attachments/assets/8a8bd010-c729-4488-9fda-f59460bbade4" />
 
+<img width="835" height="304" alt="image" src="https://github.com/user-attachments/assets/6e3f437c-e364-48b6-b39a-2412a24d0e79" />
+
+
+**Cloud Guard --> Alerts**
+
+<img width="874" height="301" alt="image" src="https://github.com/user-attachments/assets/9f410c71-990c-4228-9d89-0069fe06424e" />
+
+
+**Cloud Guard --> Threat monitoring**
+
+<img width="975" height="545" alt="image" src="https://github.com/user-attachments/assets/4afa385c-7ab4-43dc-9ea6-21d9c7ce5bba" />
+
