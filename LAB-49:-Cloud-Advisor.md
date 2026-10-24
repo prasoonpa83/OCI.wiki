@@ -18,3 +18,6 @@ Cloud Advisor generally analyzes the tenancy once a day. Some recommendations re
 
 **Governance & Administration --> Cloud Advisor**
 
+<img width="1463" height="732" alt="image" src="https://github.com/user-attachments/assets/b9e2828d-e79f-4a4b-9a82-0636e82321d1" />
+
+<img width="530" height="464" alt="image" src="https://github.com/user-attachments/assets/ea989723-c6a4-4d86-82e2-710f66eaf172" />
