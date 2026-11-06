@@ -100,3 +100,40 @@ In the next step, domain verification is necessary.
 
 <img width="967" height="544" alt="image" src="https://github.com/user-attachments/assets/1850a8e4-f7c3-46bd-9447-b4f4ab72784a" />
 
+Download Certificate
+
+<img width="945" height="706" alt="image" src="https://github.com/user-attachments/assets/7e7bc4dc-c2a8-414e-af2f-a61a57026028" />
+
+In The Putty
+
+```
+keytool -importkeystore -srckeystore keystore.jks -destkeystore keystore.p12 -srcstoretype jks -deststoretype pkcs12
+```
+```
+openssl pkcs12 -nodes -in keystore.p12 -out keystore.pem
+ls -lrth
+```
+<img width="592" height="278" alt="image" src="https://github.com/user-attachments/assets/99e1a6ab-2d99-4075-8812-15d1571b57d4" />
+
+### LOGIN TO CONSOLE AND OPEN LOAD BALANCER
+
+<img width="1261" height="606" alt="image" src="https://github.com/user-attachments/assets/d93fb82b-1514-4c26-8d5e-d512ba0f3ee5" />
+
+**ADD CERTIFICATE**
+
+<img width="1454" height="730" alt="image" src="https://github.com/user-attachments/assets/bdcde995-8876-403d-8051-bba33fdf8d07" />
+
+
+<img width="1265" height="248" alt="image" src="https://github.com/user-attachments/assets/026970e0-fc62-4c00-8144-f895c91c8422" />
+
+**In the Listener : Edit Listener**
+
+<img width="1165" height="734" alt="image" src="https://github.com/user-attachments/assets/456a8708-fbfc-482d-a7df-7b531b1f3b57" />
+
+<img width="1166" height="398" alt="image" src="https://github.com/user-attachments/assets/ae46fb09-85b5-48c4-946b-2e9368d8879c" />
+
+In the web subnet of spoke vcn change the security list protocol from 80 to 443
+
+<img width="1119" height="661" alt="image" src="https://github.com/user-attachments/assets/91e2be65-1f42-4d85-a7b1-bcea6abfd863" />
+
+<img width="1088" height="396" alt="image" src="https://github.com/user-attachments/assets/0d1c2293-7529-46f1-9c16-557b8b7b759e" />
