@@ -139,4 +139,38 @@ In the web subnet of spoke vcn change the security list protocol from 80 to 443
 
 <img width="1119" height="661" alt="image" src="https://github.com/user-attachments/assets/91e2be65-1f42-4d85-a7b1-bcea6abfd863" />
 
-<img width="1088" height="396" alt="image" src="https://github.com/user-attachments/assets/0d1c2293-7529-46f1-9c16-557b8b7b759e" />
+<img width="1287" height="661" alt="image" src="https://github.com/user-attachments/assets/0b38779b-52a2-4cbb-a45f-fcc3e9981bbc" />
+
+**Hub subnet security list change to 443**
+<img width="1282" height="671" alt="image" src="https://github.com/user-attachments/assets/abfacf0f-347d-46e1-bcf7-a0a101779d1b" />
+
+**Load Balancer backend**
+<img width="1467" height="682" alt="image" src="https://github.com/user-attachments/assets/801459b3-f994-4ddb-bf95-09cabc72e01e" />
+
+**Removing service gateway from Route table of app subnet**
+
+<img width="1290" height="486" alt="image" src="https://github.com/user-attachments/assets/628814ee-e9d0-4805-a129-c37326cb8173" />
+
+**SSL Validation check in ZeroSSL**
+
+<img width="709" height="617" alt="image" src="https://github.com/user-attachments/assets/2e09f883-e762-4883-9ce3-57edf7d47131" />
+
+**In the console validating the parameters using the commands**
+
+```
+nslookup itsm.prasoonpa.com 8.8.8.8
+nc -vz itsm.prasoonpa.com 443
+openssl s_client -connect itsm.prasoonpa.com:443 -servername itsm.prasoonpa.com -showcerts
+openssl s_client -connect itsm.prasoonpa.com:443 -servername itsm.prasoonpa.com </dev/null 2>/dev/null | openssl x509 -noout -subject -issuer -dates -ext subjectAltName
+openssl s_client -connect itsm.prasoonpa.com:443 -servername itsm.prasoonpa.com </dev/null 2>/dev/null | openssl x509 -noout -text
+openssl s_client -connect itsm.prasoonpa.com:443 -servername itsm.prasoonpa.com </dev/null 2>/dev/null | openssl x509 -noout -dates
+openssl s_client -connect itsm.prasoonpa.com:443 -servername itsm.prasoonpa.com </dev/null 2>/dev/null | openssl x509 -noout -issuer -subject -text
+openssl s_client -connect itsm.prasoonpa.com:443 -servername itsm.prasoonpa.com
+curl -Iv https://itsm.prasoonpa.com
+```
+
+**Loading the load balancer website**
+
+<img width="1140" height="457" alt="image" src="https://github.com/user-attachments/assets/9022b217-dcd6-406c-9d10-ebd207d60c26" />
+
+**Successfully secured the website with SSL certificates  and load balancer (HTTP to HTTPS)**
