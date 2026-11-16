@@ -95,7 +95,7 @@ Creating SSL Certificate
 
 In the next step, domain verification is necessary.
 
-<img width="962" height="541" alt="image" src="https://github.com/user-attachments/assets/769a65d5-0b6f-4c0e-83f6-04444d5be903" />
+<img width="862" height="497" alt="image" src="https://github.com/user-attachments/assets/c7c1a28f-e899-44df-b443-90c8bf39d53c" />
 
 Download Certificate
 
