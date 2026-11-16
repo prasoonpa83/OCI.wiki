@@ -43,15 +43,13 @@ keytool -genkey -alias test -keyalg RSA -keysize 2048 -keystore keystore.jks
 
 **Enter the details as accordingly**
 
-itsm.prasoonpa.com
-<img width="888" height="359" alt="image" src="https://github.com/user-attachments/assets/fed092ba-1748-449a-b317-9d7e703ad24e" />
+<img width="883" height="359" alt="image" src="https://github.com/user-attachments/assets/d405e102-60b5-456a-a108-35b8a3d88d86" />
 
 **Checking the generated key with the command below**
 
 ```
 keytool -list -keystore keystore.jks
 ```
-<img width="874" height="194" alt="image" src="https://github.com/user-attachments/assets/8169d66b-7165-4438-a951-b46586e36fc6" />
 
 **Executing the command with the verbose option**
 
@@ -59,8 +57,6 @@ keytool -list -keystore keystore.jks
 keytool -list -keystore keystore.jks -v
 ```
 This creates a certificate with a validity of 90 days from 06 Nov 2026 till 04 Feb 2027
-
-<img width="873" height="560" alt="image" src="https://github.com/user-attachments/assets/d5adf2f7-0e21-4a1c-9afc-2095a2ed8191" />
 
 **Generate a CSR File**
 
@@ -87,7 +83,7 @@ Logging into ZEROSSL and creating a free plan
 
 Creating SSL Certificate
 
-<img width="886" height="449" alt="image" src="https://github.com/user-attachments/assets/a6a66c60-6f5a-4f4f-a6b7-aea51dc7e962" />
+<img width="886" height="440" alt="image" src="https://github.com/user-attachments/assets/88497ad8-7840-43ff-9b10-beae344dac71" />
 
 <img width="892" height="383" alt="image" src="https://github.com/user-attachments/assets/9efd5816-9a10-4cc2-b5fc-cf7900762a66" />
 
@@ -99,7 +95,7 @@ Creating SSL Certificate
 
 In the next step, domain verification is necessary.
 
-<img width="967" height="544" alt="image" src="https://github.com/user-attachments/assets/1850a8e4-f7c3-46bd-9447-b4f4ab72784a" />
+<img width="962" height="541" alt="image" src="https://github.com/user-attachments/assets/769a65d5-0b6f-4c0e-83f6-04444d5be903" />
 
 Download Certificate
 
